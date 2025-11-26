@@ -134,7 +134,7 @@ Ambos são carregados por caminho absoluto.
 - Verificação do estado da conexão  
 - Simulação fiel de um sistema PDV real
 
-- Autores:
+## Autores:
 - Heitor
 - Isabelli
 - João Macedo
