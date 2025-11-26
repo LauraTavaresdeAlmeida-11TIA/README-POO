@@ -133,3 +133,9 @@ Ambos são carregados por caminho absoluto.
 - Menu interativo organizado  
 - Verificação do estado da conexão  
 - Simulação fiel de um sistema PDV real
+
+- Autores:
+- Heitor
+- Isabelli
+- João Macedo
+- Laura Tavares
